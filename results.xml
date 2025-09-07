@@ -1,0 +1,107 @@
+<testsuites id="" name="" tests="4" failures="1" skipped="2" errors="0" time="1.592344">
+<testsuite name="Duplicateapi.spec.js" timestamp="2025-09-06T12:06:57.356Z" hostname="chromium" tests="4" failures="1" skipped="2" time="0.796" errors="0">
+<testcase name="User lifecycle › Get users" classname="Duplicateapi.spec.js" time="0.219">
+<system-out>
+<![CDATA[{
+  page: [33m2[39m,
+  per_page: [33m6[39m,
+  total: [33m12[39m,
+  total_pages: [33m2[39m,
+  data: [
+    {
+      id: [33m7[39m,
+      email: [32m'michael.lawson@reqres.in'[39m,
+      first_name: [32m'Michael'[39m,
+      last_name: [32m'Lawson'[39m,
+      avatar: [32m'https://reqres.in/img/faces/7-image.jpg'[39m
+    },
+    {
+      id: [33m8[39m,
+      email: [32m'lindsay.ferguson@reqres.in'[39m,
+      first_name: [32m'Lindsay'[39m,
+      last_name: [32m'Ferguson'[39m,
+      avatar: [32m'https://reqres.in/img/faces/8-image.jpg'[39m
+    },
+    {
+      id: [33m9[39m,
+      email: [32m'tobias.funke@reqres.in'[39m,
+      first_name: [32m'Tobias'[39m,
+      last_name: [32m'Funke'[39m,
+      avatar: [32m'https://reqres.in/img/faces/9-image.jpg'[39m
+    },
+    {
+      id: [33m10[39m,
+      email: [32m'byron.fields@reqres.in'[39m,
+      first_name: [32m'Byron'[39m,
+      last_name: [32m'Fields'[39m,
+      avatar: [32m'https://reqres.in/img/faces/10-image.jpg'[39m
+    },
+    {
+      id: [33m11[39m,
+      email: [32m'george.edwards@reqres.in'[39m,
+      first_name: [32m'George'[39m,
+      last_name: [32m'Edwards'[39m,
+      avatar: [32m'https://reqres.in/img/faces/11-image.jpg'[39m
+    },
+    {
+      id: [33m12[39m,
+      email: [32m'rachel.howell@reqres.in'[39m,
+      first_name: [32m'Rachel'[39m,
+      last_name: [32m'Howell'[39m,
+      avatar: [32m'https://reqres.in/img/faces/12-image.jpg'[39m
+    }
+  ],
+  support: {
+    url: [32m'https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral'[39m,
+    text: [32m'Tired of writing endless social media content? Let Content Caddy generate it for you.'[39m
+  }
+}
+
+[[ATTACHMENT|test-results\Duplicateapi-User-lifecycle-Get-users-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="User lifecycle › Create user" classname="Duplicateapi.spec.js" time="0.577">
+<failure message="Duplicateapi.spec.js:12:3 Create user" type="FAILURE">
+<![CDATA[  [chromium] › Duplicateapi.spec.js:12:3 › User lifecycle › Create user ────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 201
+    Received: 401
+
+      16 |     });
+      17 |     console.log('create status:', res.status(), await res.text()); // debug line
+    > 18 |     expect(res.status()).toBe(201);
+         |                          ^
+      19 |     const body = await res.json();
+      20 |     userId = body.id;
+      21 |     expect(userId).toBeTruthy();
+        at C:\Users\Jasmin\Documents\Playwright\playwrightAutomation\tests\Duplicateapi.spec.js:18:26
+
+    attachment #1: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\Duplicateapi-User-lifecycle-Create-user-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\Duplicateapi-User-lifecycle-Create-user-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[create status: [33m401[39m {"error":"Missing API key"}
+
+[[ATTACHMENT|test-results\Duplicateapi-User-lifecycle-Create-user-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="User lifecycle › Update user" classname="Duplicateapi.spec.js" time="0">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="User lifecycle › Delete user" classname="Duplicateapi.spec.js" time="0">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
